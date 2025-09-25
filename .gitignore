@@ -1,0 +1,16 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Node
+node_modules/
+
+# Ignore Python cache
+_pycache_/
+*.pyc
+
+# Ignore VS Code settings
+.vscode/
