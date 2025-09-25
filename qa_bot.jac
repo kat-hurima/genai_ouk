@@ -6,7 +6,7 @@ walker ask_question {
         http.post(
             url="https://api-inference.huggingface.co/models/google/gemma-2b-it",
             headers={
-                "Authorization": "Bearer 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",
+                "Authorization": "Bearer API_KEY",
                 "Content-Type": "application/json"
             },
             body={

@@ -1,11 +1,11 @@
-# OS files
+# Ignore OS files
 .DS_Store
 Thumbs.db
 
-# Logs
+# Ignore Logs
 *.log
 
-# Node
+# Ignore Node
 node_modules/
 
 # Ignore Python cache
